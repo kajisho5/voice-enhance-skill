@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2026-12-03
+
+- ci(release): push the release commit and tag atomically; count only tags main contains (#29) (da6fa23)
+
 ## 1.1.0 - 2026-11-21
 
 - feat(isolate): DPDFNet 48 kHz as an opt-in second engine; DeepFilterNet3 stays the default (#28) (81f68c7)
